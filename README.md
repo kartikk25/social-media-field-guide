@@ -2,6 +2,12 @@
 
 A practical starter guide to creating useful social content, learning from real audience response, and avoiding empty engagement tricks.
 
+## Start here
+
+- [30-day social content plan](30_DAY_PLAN.md)
+- [Creator video notes and source checks](CREATOR_VIDEO_NOTES.md)
+- [MIT License](LICENSE)
+
 This guide is for small businesses, creators, and teams that need a repeatable workflow across social platforms. It is a set of starting points to test, not a promise of reach, followers, leads, or sales. Platform features and policies change; verify current guidance in each platform's official help center before relying on a specific feature or eligibility rule.
 
 ## Start with one clear job
