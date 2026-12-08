@@ -4,6 +4,7 @@ A practical starter guide to creating useful social content, learning from real 
 
 ## Start here
 
+- [First-week ready-to-record posts](FIRST_WEEK_POSTS.md)
 - [30-day social content plan](30_DAY_PLAN.md)
 - [Creator video notes and source checks](CREATOR_VIDEO_NOTES.md)
 - [MIT License](LICENSE)
